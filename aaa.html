@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="th">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>love</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+</head>
+
+
+<style>
+    
+
+
+
+body {
+        background: #f7f7f7;
+        font-family: "Segoe UI", sans-serif;
+      }
+      .card {
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        transition: transform 0.2s ease;
+        margin-bottom: 25px;
+      }
+      .card:hover {
+        transform: scale(1.03);
+      }
+      .card-img-top {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+      }
+      .btn-price {
+        background-color: #ff6f61;
+        color: white;
+        border: none;
+        font-weight: 600;
+        border-radius: 10px;
+      }
+      .btn-price:hover {
+        background-color: #ff3b2e;
+      }
+
+
+
+
+
+
+
+
+
+</style>
+
+
+
+<body>
+
+<br><br><br>
+
+
+
+<div class="row">
+
+
+<div class="col-md-4">
+    <br>
+</div>
+
+<div class="col-md-4">
+ <div class="card">
+                <img src="https://png.pngtree.com/png-vector/20240317/ourmid/pngtree-cute-lovers-couple-sitting-and-eating-together-happy-valentine-chibi-cartoon-png-image_11994071.png" 
+                     class="card-img-top image-hover-zoom" alt="Shabushi">
+                <div class="card-body text-center">
+                    <h6 style="font-weight: 700; margin-bottom: 1rem;">หนูต้นหอม รัก พี่ไหม</h6>
+                    <div class="d-flex gap-2 justify-content-center">
+                        <!-- ปุ่ม -->
+<button class="btn btn-sm btn-danger image-hover-zoom" onclick="openPopup()">
+    🥰รัก
+</button>
+
+<!-- กล่องหน้าลอย (Popup) -->
+<div id="popup" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup()">&times;</span>
+         <div class="card">
+                <img src="https://us-fbcloud.net/wb/data/855/855032-img-1424326724-1.jpg" 
+                     class="card-img-top image-hover-zoom" alt="Shabushi">
+                     พี่ ก็ รักเธอ
+                     <br>💖💖💖💖💖💖💖💖💖💖💖💖💖💖
+
+    </div>
+</div>
+</div>
+
+<style>
+/* พื้นหลังมืด */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+/* กล่องขาว */
+.popup-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+    position: relative;
+}
+
+/* ปุ่มปิด */
+.close {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    font-size: 22px;
+    cursor: pointer;
+}
+</style>
+
+<script>
+function openPopup() {
+    document.getElementById("popup").style.display = "flex";
+}
+function closePopup() {
+    document.getElementById("popup").style.display = "none";
+}
+</script>
+
+                        <!-- ปุ่ม ไม่รัก -->
+<button class="btn btn-sm btn-secondary image-hover-zoom" onclick="openPopupNoLove()">
+    😭ไม่รัก
+</button>
+
+<!-- กล่องหน้าลอย (Popup ไม่รัก) -->
+<div id="popup-nolove" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closePopupNoLove()">&times;</span>
+        <div class="card">
+            <img src="https://img.freepik.com/premium-photo/picture-couple-with-girl-hugging-her_951133-36746.jpg?semt=ais_incoming&w=740&q=80" 
+                 class="card-img-top image-hover-zoom" alt="Sad">
+            ไม่ได้หนูต้องรักพี่ ฮ่าๆๆ🤪
+            
+        </div>
+    </div>
+</div>
+
+<script>
+function openPopupNoLove() {
+    document.getElementById("popup-nolove").style.display = "flex";
+}
+function closePopupNoLove() {
+    document.getElementById("popup-nolove").style.display = "none";
+}
+</script>
+
+                    </div>
+                </div>
+            </div>
+</div>
+
+  
+
+  <div class="col-md-4">
+<br>
+</div>
+
+
+
+
+
+</div>
+
+
+
+    <!-- ========== Bootstrap JS ========== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
